@@ -37,7 +37,12 @@ function initBookingEstimator() {
     'party_decoration': { label: 'Party & Balloon Decoration', rate: 799 },
     'pest_control': { label: 'Pest & Bug Control', rate: 499 },
     'plumber': { label: 'Plumbing & Pipe Fixing', rate: 199 },
-    'water_purifier': { label: 'Water Purifier RO Service', rate: 299 }
+    'water_purifier': { label: 'Water Purifier RO Service', rate: 299 },
+    'full_body_massage': { label: 'Full Body Massage', rate: 599 },
+    'head_shoulder_massage': { label: 'Head & Shoulder Massage', rate: 299 },
+    'deep_tissue_massage': { label: 'Deep Tissue Massage', rate: 699 },
+    'foot_massage': { label: 'Foot & Leg Massage', rate: 299 },
+    'ayurvedic_massage': { label: 'Ayurvedic Oil Massage', rate: 799 }
   };
 
   function updateEstimate() {
